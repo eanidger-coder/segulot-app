@@ -11,6 +11,25 @@
     <meta name="apple-mobile-web-app-title" content="סגולות" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <title>סְגֻלּוֹת</title>
+    <!-- (item 181) the card a chat draws for a link of the site: WhatsApp, Telegram and the rest read these tags, and without
+         them a link to a reading came as a bare address. The name and the line are the store's (its og:title and short
+         description, read 07/12/2026), the picture is the app's icon. Every message of the app that goes as a text puts a
+         link of this site first, since a chat reads only the first 300 KB of a page for its card and the store's page puts
+         its own tags after 1 MB (measured 07/12/2026 22:50); one that goes with the app's card shows that picture instead. The picture is the icon as a JPEG of 61 KB (public/share-icon.jpg): a chat
+         shows no picture over 300 KB, and the PNG of the icon is 339 KB. No og:url: one address for every page would send
+         a link of a segula to the front page where a site takes it as the address to open. These tags stay at the head. -->
+    <meta name="description" content="סידור, תהילים, זמני היום, ברכת המזון וסגולות. מה שצריך מופיע לבד, בזמן הנכון" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="סגולות" />
+    <meta property="og:locale" content="he_IL" />
+    <meta property="og:title" content="סגולות ותפילות · סידור וזמנים" />
+    <meta property="og:description" content="סידור, תהילים, זמני היום, ברכת המזון וסגולות. מה שצריך מופיע לבד, בזמן הנכון" />
+    <meta property="og:image" content="https://segulot.pages.dev/share-icon.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="512" />
+    <meta property="og:image:height" content="512" />
+    <meta property="og:image:alt" content="הסמל של סגולות: מגן דוד זהוב ובתוכו להבה" />
+    <meta name="twitter:card" content="summary" />
     <script>
       /* Theme and sacred-text face are applied BEFORE the bundle loads. React state
          would be too late: the first paint would use the default face and then swap,
@@ -37,7 +56,7 @@
         if (localStorage.getItem('verses.flow') === 'true') document.documentElement.setAttribute('data-verses', 'flow');
       } catch (e) { /* keep the lines */ }
     </script>
-    <script type="module" crossorigin src="./assets/app-YBi8V8fS.js"></script>
+    <script type="module" crossorigin src="./assets/app-bpjlsWAY.js"></script>
   </head>
   <body>
     <div id="root"></div>
