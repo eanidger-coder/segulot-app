@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex">
+<title>סגולות ותפילות: להורדת האפליקציה</title>
+<!--
+  The address of the codes that offer the app itself (src/lib/appLinks.ts GET_URL): the page for the synagogue, "ברקוד" in "שתפו את סגולות", the foot of a page that has no
+  address of its own. The owner, 24/12/2026 22:17: "אני תמיד מעדיף את החנות", and 22:18: "כל דבר תלוי מה שיתפת". An Android phone goes from here to Google Play at once; an iPhone,
+  which the store has nothing for, opens the app in its browser; a computer is shown this page. A printed code cannot be changed, and this page can: the day there is an app
+  for the iPhone, the same codes lead to it.
+-->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="סגולות">
+<meta property="og:title" content="סגולות ותפילות · אפליקציה חינמית">
+<meta property="og:description" content="סידור, תהילים, סגולות, ברכות וזמני היום. מנוקד ומוטעם, בלי פרסומות וגם בלי אינטרנט.">
+<meta property="og:url" content="https://segulot.pages.dev/app">
+<meta property="og:image" content="https://segulot.pages.dev/icon-512.png">
+<meta property="og:locale" content="he_IL">
+<link rel="icon" type="image/png" href="./favicon.png">
+<script>
+  (function () {
+    var ua = navigator.userAgent || '', nav = window.performance && performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+    if (nav && nav.type === 'back_forward') return; // who comes back from the store stays here
+    if (/Android/i.test(ua)) location.href = 'https://play.google.com/store/apps/details?id=com.segulot.app';
+    else if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) location.replace('./');
+  })();
+</script>
+<style>
+  @font-face { font-family: "Rubik"; src: url("fonts/Rubik-Hebrew.woff2") format("woff2"); font-weight: 300 900; font-display: swap; unicode-range: U+0590-05FF, U+20AA, U+FB1D-FB4F; }
+  @font-face { font-family: "Rubik"; src: url("fonts/Rubik-Latin.woff2") format("woff2"); font-weight: 300 900; font-display: swap; unicode-range: U+0000-00FF, U+2000-206F; }
+  :root { --bg: #fcfaf4; --ink: #1c1b18; --soft: #4a4438; --gold: #c0a064; --line: #b08d4c; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #1a1814; --ink: #f4efe4; --soft: #d6ccb8; } }
+  * { box-sizing: border-box; }
+  html { font-size: 20px; -webkit-text-size-adjust: 100%; }
+  body { margin: 0; min-height: 100vh; padding: 32px 20px 24px; background: var(--bg); color: var(--ink); font-family: Rubik, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.6; text-align: center; }
+  main { max-width: 26rem; margin: 0 auto; }
+  .logo { display: block; width: 116px; height: 116px; margin: 0 auto 14px; border-radius: 26px; }
+  h1 { font-size: 1.55rem; line-height: 1.3; margin: 0 0 8px; }
+  p { margin: 0 0 14px; }
+  .soft { color: var(--soft); }
+  .badge { display: inline-block; margin: 8px 0 2px; border-radius: 12px; }
+  .badge img { display: block; width: 258px; height: 100px; }
+  .open { display: block; margin: 14px auto 0; padding: 15px 18px; border: 1.5px solid var(--line); border-radius: 16px; color: var(--ink); font-weight: 600; text-decoration: none; }
+  footer { margin-top: 34px; font-size: .9rem; }
+  footer a { color: var(--ink); padding: 10px; display: inline-block; }
+  a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="./icon-512.png" alt="" width="116" height="116">
+  <h1>סגולות ותפילות</h1>
+  <p>סידור, תהילים, סגולות, ברכות וזמני היום. בחינם, בלי פרסומות וגם בלי אינטרנט.</p>
+  <p class="soft">לטלפון אנדרואיד:</p>
+  <a class="badge" href="https://play.google.com/store/apps/details?id=com.segulot.app"><img src="./badges/iw_badge_web_generic.png" alt="כעת ב-Google Play" width="258" height="100"></a>
+  <p class="soft" style="margin-top:16px">לאייפון ולמחשב:</p>
+  <a class="open" href="./">פתיחה בדפדפן</a>
+  <footer><a href="./accessibility.html">הצהרת נגישות</a></footer>
+</main>
+</body>
+</html>

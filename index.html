@@ -44,9 +44,16 @@
         // Whitelisted, not pasted straight onto the element: this runs before the
         // bundle and writes an attribute that selects a CSS rule, so an unknown or
         // stale value must fall back to the default face rather than land as-is.
-        // 'taamey' is the default and needs no attribute at all.
+        // 'hadasim' is the default (item 260, 24/12/2026) and needs no attribute at all.
         var f = (localStorage.getItem('serifFont') || '').replace(/"/g, '');
-        if (['keter', 'nachlieli', 'david', 'shofar'].indexOf(f) >= 0) {
+        // Until then the default was 'taamey', and the app writes its default into storage at the first start: whoever holds 'taamey' may have chosen it
+        // or not, and nothing tells the two apart. So it is moved once, here, before anything is painted; 'taamey' chosen from now on stays.
+        // The same is done for an old backup file (src/lib/backup.ts, cleanBackup).
+        if (localStorage.getItem('serifFont.moved') === null) {
+          if (f === 'taamey') { f = 'hadasim'; localStorage.setItem('serifFont', '"hadasim"'); }
+          localStorage.setItem('serifFont.moved', 'true');
+        }
+        if (['taamey', 'keter', 'nachlieli', 'david', 'shofar'].indexOf(f) >= 0) {
           document.documentElement.setAttribute('data-font', f);
         }
       } catch (e) { /* keep the default face */ }
@@ -56,7 +63,7 @@
         if (localStorage.getItem('verses.flow') === 'true') document.documentElement.setAttribute('data-verses', 'flow');
       } catch (e) { /* keep the lines */ }
     </script>
-    <script type="module" crossorigin src="./assets/app-P0ef4OGY.js"></script>
+    <script type="module" crossorigin src="./assets/app-CzAfPerY.js"></script>
   </head>
   <body>
     <div id="root"></div>

@@ -19,11 +19,13 @@
 <link rel="icon" type="image/png" href="./favicon.png">
 <link rel="apple-touch-icon" href="./icon-512.png">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700&family=Assistant:wght@400;600;700&display=swap">
 
 <style>
+  /* the site's own fonts: nothing of this page is asked from another server (24/12/2026) */
+  @font-face { font-family: "Rubik"; src: url("fonts/Rubik-Hebrew.woff2") format("woff2"); font-weight: 300 900; font-display: swap; unicode-range: U+0590-05FF, U+20AA, U+FB1D-FB4F; }
+  @font-face { font-family: "Rubik"; src: url("fonts/Rubik-Latin.woff2") format("woff2"); font-weight: 300 900; font-display: swap; unicode-range: U+0000-00FF, U+2000-206F; }
+  @font-face { font-family: "Taamey Frank CLM"; src: url("fonts/TaameyFrankCLM-Medium.woff2") format("woff2"); font-weight: 400 500; font-display: swap; }
+  @font-face { font-family: "Taamey Frank CLM"; src: url("fonts/TaameyFrankCLM-Bold.woff2") format("woff2"); font-weight: 600 900; font-display: swap; }
   :root {
     --bg: #f2ebdd;
     --surface: #fcf8f0;
@@ -57,7 +59,7 @@
     margin: 0;
     background: var(--bg);
     color: var(--ink);
-    font-family: "Assistant", "Segoe UI", system-ui, -apple-system, sans-serif;
+    font-family: "Rubik", "Segoe UI", system-ui, -apple-system, sans-serif;
     font-size: 1rem;
     line-height: 1.6;
     direction: rtl;
@@ -85,7 +87,7 @@
 
   h1 {
     margin: 0;
-    font-family: "Frank Ruhl Libre", "Times New Roman", serif;
+    font-family: "Taamey Frank CLM", "Times New Roman", serif;
     font-weight: 700;
     font-size: clamp(2.9rem, 13vw, 3.9rem);
     line-height: 1.15;
@@ -126,7 +128,7 @@
 
   h2 {
     margin: 0 0 .3rem;
-    font-family: "Frank Ruhl Libre", "Times New Roman", serif;
+    font-family: "Taamey Frank CLM", "Times New Roman", serif;
     font-weight: 700;
     font-size: 1.6rem;
     line-height: 1.3;
@@ -208,7 +210,7 @@
   footer a { color: var(--accent); }
 
   .sig {
-    font-family: "Frank Ruhl Libre", "Times New Roman", serif;
+    font-family: "Taamey Frank CLM", "Times New Roman", serif;
     font-size: 1.05rem;
     color: var(--ink);
     padding-top: .4rem;
